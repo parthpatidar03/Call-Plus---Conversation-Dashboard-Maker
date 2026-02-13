@@ -1,7 +1,39 @@
-.POQ
+# Secrets & Environment
 .env
-RUN.md
-CHECKLIST.md
+.env.local
+
+# Documentation folders (your learning notes)
+POQ/
+
+# Internal setup guides
 GITHUB_SETUP.md
-CONTRIBUTING.md 
 push_to_github.bat
+
+# Test files and temporary audio
+GET_AUDIO.md
+generate_test_audio.py
+quick_test.py
+test_outputs/
+*.mp3
+*.wav
+*.m4a
+
+# Backend uploads/outputs (keep structure, not content)
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/outputs/*
+!backend/outputs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
